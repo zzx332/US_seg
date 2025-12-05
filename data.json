@@ -1,0 +1,14 @@
+{ 
+    "channel_names": {  
+    "0": "US" 
+  }, 
+    "labels": {  
+      "background": 0,
+      "LV": 1,
+      "LA": 2,   
+      "RA": 3,
+      "RV": 4
+    }, 
+    "numTraining": 1971, 
+    "file_ending": ".nii.gz"
+}
